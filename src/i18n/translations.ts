@@ -1,0 +1,67 @@
+export type Language = "en" | "kn";
+
+export const translations = {
+  en: {
+    appName: "Incredible Karnataka",
+    explore: "Explore",
+    stories: "Stories",
+    saved: "Saved",
+    profile: "Profile",
+    map: "Map",
+    exploringArea: "Exploring R.T. Nagar",
+    authenticFood: "Authentic Food in R.T. Nagar",
+    localArtisans: "Local Artisans",
+    hiddenGems: "Hidden Gems",
+    viewAll: "View all",
+    interactiveMap: "Interactive Map",
+    discoverSpots: "Discover 12 more spots",
+    login: "Login",
+    signup: "Sign up",
+    email: "Email",
+    password: "Password",
+    fullName: "Full name",
+    continue: "Continue",
+    createAccount: "Create account",
+    dontHaveAccount: "Don't have an account?",
+    alreadyHaveAccount: "Already have an account?",
+    language: "Language",
+    visitNow: "Visit Now",
+    supportLocal: "Support Local",
+    behindScenes: "Behind the Scenes",
+    food: "Food",
+    artisans: "Artisans"
+  },
+  kn: {
+    appName: "ಇನ್‌ಕ್ರೆಡಿಬಲ್ ಕರ್ನಾಟಕ",
+    explore: "ಅನ್ವೇಷಿಸಿ",
+    stories: "ಕಥೆಗಳು",
+    saved: "ಉಳಿಸಿದವು",
+    profile: "ಪ್ರೊಫೈಲ್",
+    map: "ನಕ್ಷೆ",
+    exploringArea: "ಆರ್.ಟಿ. ನಗರ ಅನ್ವೇಷಣೆ",
+    authenticFood: "ಆರ್.ಟಿ. ನಗರದಲ್ಲಿ ಮೂಲ ಆಹಾರ",
+    localArtisans: "ಸ್ಥಳೀಯ ಕಲಾವಿದರು",
+    hiddenGems: "ಅಡಗಿದ ರತ್ನಗಳು",
+    viewAll: "ಎಲ್ಲವನ್ನು ನೋಡಿ",
+    interactiveMap: "ಇಂಟರಾಕ್ಟಿವ್ ನಕ್ಷೆ",
+    discoverSpots: "ಇನ್ನೂ 12 ಸ್ಥಳಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ",
+    login: "ಲಾಗಿನ್",
+    signup: "ಸೈನ್ ಅಪ್",
+    email: "ಇಮೇಲ್",
+    password: "ಪಾಸ್ವರ್ಡ್",
+    fullName: "ಪೂರ್ಣ ಹೆಸರು",
+    continue: "ಮುಂದುವರಿಸಿ",
+    createAccount: "ಖಾತೆ ರಚಿಸಿ",
+    dontHaveAccount: "ಖಾತೆ ಇಲ್ಲವೇ?",
+    alreadyHaveAccount: "ಈಗಾಗಲೇ ಖಾತೆಯಿದೆಯೇ?",
+    language: "ಭಾಷೆ",
+    visitNow: "ಈಗ ಭೇಟಿ ನೀಡಿ",
+    supportLocal: "ಸ್ಥಳೀಯರಿಗೆ ಬೆಂಬಲ",
+    behindScenes: "ಹಿಂದಿನ ಕಥೆಗಳು",
+    food: "ಆಹಾರ",
+    artisans: "ಕಲಾವಿದರು"
+  }
+} as const;
+
+export type TranslationKey = keyof typeof translations.en;
+

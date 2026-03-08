@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Incredible Karnataka",
+    "slug": "incredible-karnataka",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "plugins": [],
+    "extra": {
+      "projectName": "Incredible Karnataka"
+    }
+  }
+}
